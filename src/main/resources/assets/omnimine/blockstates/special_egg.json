@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "hatch=0": {
+      "model": "minecraft:block/dragon_egg"
+    },
+    "hatch=1": {
+      "model": "minecraft:block/dragon_egg"
+    },
+    "hatch=2": {
+      "model": "minecraft:block/dragon_egg"
+    },
+    "hatch=3": {
+      "model": "minecraft:block/dragon_egg"
+    },
+    "hatch=4": {
+      "model": "minecraft:block/dragon_egg"
+    },
+    "hatch=5": {
+      "model": "minecraft:block/dragon_egg"
+    },
+    "hatch=6": {
+      "model": "minecraft:block/dragon_egg"
+    },
+    "hatch=7": {
+      "model": "minecraft:block/dragon_egg"
+    },
+    "hatch=8": {
+      "model": "minecraft:block/dragon_egg"
+    },
+    "hatch=9": {
+      "model": "minecraft:block/dragon_egg"
+    }
+  }
+}
